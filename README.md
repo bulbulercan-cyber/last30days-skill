@@ -1,5 +1,11 @@
 # /last30days
 
+## This fork: Pulse Opportunities + Satisofisi acquisition
+
+This fork retains the upstream last30days engine and adds an opt-in conversation-to-action research route: compare equal UTC windows, rank observed discussion and engagement by source, identify opportunity signals, and propose evidence-linked tasks. It includes a seven-language, 140-query new-buyer profile for Satisofisi. Results are retrieved samples, not internet-wide volume or verified buyer identities; tasks are proposals, not execution.
+
+Install this fork (rather than upstream) with `npx skills add bulbulercan-cyber/last30days-skill -g`. In a skill-capable host request `Pulse opportunity research on TOPIC` or `Satisofisi new-buyer research`. See [Pulse usage](docs/PULSE_OPPORTUNITIES.md), [Satisofisi configuration and usage](docs/SATISOFISI_PULSE.md), and [agent specification](docs/PULSE_AGENT_PROMPT.md). The upstream installation instructions below are preserved for reference.
+
 English | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Tiếng Việt](README.vi.md) | [Русский](README.ru.md) | [Українська](README.uk.md)
 
 <p align="center">

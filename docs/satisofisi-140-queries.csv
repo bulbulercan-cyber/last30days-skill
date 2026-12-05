@@ -1,0 +1,141 @@
+﻿id,language,market,intent,query,priority_override
+tr-tr-buy,tr,TR,buy,İstanbul müteahhitten taksitli sıfır daire arıyorum,0
+tr-tr-price,tr,TR,price,Türkiye'de yeni konut fiyatı ve ödeme planı nasıl öğrenilir,0
+tr-tr-objection,tr,TR,objection,Antalya Alanya yeni konut almak isteyen yabancıların sorunları,0
+tr-tr-comparison,tr,TR,comparison,İstanbul'da teslim edilmiş yeni konut mu inşaattan daire mi,0
+tr-tr-procedure,tr,TR,procedure,Türkiye'de ev almak için vatandaşlık ve ikamet seçenekleri,0
+tr-nc-buy,tr,NC,buy,İskele Long Beach satılık yeni daire fiyat ve taksit,0
+tr-nc-price,tr,NC,price,Girne müteahhitten deniz manzaralı yeni daire arıyorum,0
+tr-nc-objection,tr,NC,objection,Kuzey Kıbrıs'ta ev alırken koçan ve sözleşme sorunları,0
+tr-nc-comparison,tr,NC,comparison,KKTC İskele mi Girne mi yatırım için,0
+tr-nc-procedure,tr,NC,procedure,Kuzey Kıbrıs'ta ev alıp yaşamak aylık giderler,0
+tr-ae-buy,tr,AE,buy,Dubai müteahhitten off plan daire ödeme planı arıyorum,0
+tr-ae-price,tr,AE,price,Dubai'de yeni daire fiyatları peşinat ne kadar,0
+tr-ae-objection,tr,AE,objection,Dubai'de inşaattan ev alırken teslimat ve aidat sorunları,0
+tr-ae-comparison,tr,AE,comparison,Dubai mi İstanbul mu konut yatırımı için,0
+tr-ae-procedure,tr,AE,procedure,Dubai'de ev almak oturum izni için uygun mu,0
+tr-gr-buy,tr,GR,buy,Yunanistan Golden Visa için ev arıyorum Türkiye'den,10
+tr-gr-price,tr,GR,price,Atina Golden Visa uygun konut fiyatı ve ödeme planı,10
+tr-gr-objection,tr,GR,objection,Yunanistan Golden Visa ev alırken tapu ve dönüşüm sorunları,10
+tr-gr-comparison,tr,GR,comparison,Atina mı Selanik mi Golden Visa yatırımı,10
+tr-gr-procedure,tr,GR,procedure,Türkler Yunanistan Golden Visa başvurusu ev alma süreci,10
+ru-tr-buy,ru,TR,buy,Ищу квартиру в новостройке Стамбула от застройщика в рассрочку,0
+ru-tr-price,ru,TR,price,Сколько стоит новая квартира в Аланье и какой первый взнос,0
+ru-tr-objection,ru,TR,objection,Какие проблемы у иностранцев при покупке новостройки в Турции,0
+ru-tr-comparison,ru,TR,comparison,Готовая квартира или на этапе строительства в Анталье,0
+ru-tr-procedure,ru,TR,procedure,Покупка недвижимости в Турции для ВНЖ и гражданства,0
+ru-nc-buy,ru,NC,buy,Ищу квартиру от застройщика в Искеле Лонг Бич в рассрочку,0
+ru-nc-price,ru,NC,price,Цены на новостройки в Кирении Северный Кипр,0
+ru-nc-objection,ru,NC,objection,Проблемы с титулом и договором при покупке жилья на Северном Кипре,0
+ru-nc-comparison,ru,NC,comparison,Искеле или Кирения где лучше купить квартиру,0
+ru-nc-procedure,ru,NC,procedure,Сколько стоит жить на Северном Кипре после покупки жилья,0
+ru-ae-buy,ru,AE,buy,Ищу квартиру в Дубае от застройщика с рассрочкой,0
+ru-ae-price,ru,AE,price,Первоначальный взнос и цены на off plan в Дубае,0
+ru-ae-objection,ru,AE,objection,Задержка сдачи новостроек и сервисные сборы в Дубае,0
+ru-ae-comparison,ru,AE,comparison,Дубай или Турция для покупки инвестиционной квартиры,0
+ru-ae-procedure,ru,AE,procedure,Можно ли получить резидентство ОАЭ при покупке квартиры,0
+ru-gr-buy,ru,GR,buy,Ищу квартиру в Греции под золотую визу,0
+ru-gr-price,ru,GR,price,Цены на квартиры для Golden Visa в Афинах,0
+ru-gr-objection,ru,GR,objection,Риски покупки недвижимости под золотую визу в Греции,0
+ru-gr-comparison,ru,GR,comparison,Афины или Салоники где купить инвестиционную квартиру,0
+ru-gr-procedure,ru,GR,procedure,Как иностранцу купить новостройку в Греции дистанционно,0
+fa-tr-buy,fa,TR,buy,دنبال آپارتمان نوساز اقساطی مستقیم از سازنده در استانبول هستم,0
+fa-tr-price,fa,TR,price,قیمت آپارتمان نوساز آلانیا و مبلغ پیش پرداخت چقدر است,0
+fa-tr-objection,fa,TR,objection,مشکلات ایرانیان هنگام خرید خانه نوساز در ترکیه,0
+fa-tr-comparison,fa,TR,comparison,خرید آپارتمان آماده تحویل یا پیش خرید در آنتالیا,0
+fa-tr-procedure,fa,TR,procedure,خرید ملک در ترکیه برای اقامت و شهروندی چه شرایطی دارد,0
+fa-nc-buy,fa,NC,buy,دنبال آپارتمان اقساطی در اسکله لانگ بیچ قبرس شمالی هستم,0
+fa-nc-price,fa,NC,price,قیمت خانه نوساز در گیرنه قبرس شمالی و شرایط پرداخت,0
+fa-nc-objection,fa,NC,objection,مشکلات سند و قرارداد خرید ملک در قبرس شمالی,0
+fa-nc-comparison,fa,NC,comparison,برای خرید ملک در قبرس شمالی اسکله بهتر است یا گیرنه,0
+fa-nc-procedure,fa,NC,procedure,هزینه زندگی در قبرس شمالی بعد از خرید خانه,0
+fa-ae-buy,fa,AE,buy,دنبال پیش خرید آپارتمان در دبی مستقیم از سازنده هستم,0
+fa-ae-price,fa,AE,price,قیمت آپارتمان نوساز دبی و میزان پیش پرداخت,0
+fa-ae-objection,fa,AE,objection,مشکلات تأخیر تحویل و شارژ ساختمان در دبی,0
+fa-ae-comparison,fa,AE,comparison,برای سرمایه گذاری ملکی دبی بهتر است یا ترکیه,0
+fa-ae-procedure,fa,AE,procedure,شرایط اقامت امارات با خرید ملک در دبی,0
+fa-gr-buy,fa,GR,buy,دنبال ملک مناسب گلدن ویزای یونان هستم,0
+fa-gr-price,fa,GR,price,قیمت آپارتمان مناسب ویزای طلایی در آتن,0
+fa-gr-objection,fa,GR,objection,مشکلات حقوقی خرید ملک برای گلدن ویزای یونان,0
+fa-gr-comparison,fa,GR,comparison,برای سرمایه گذاری ملکی آتن بهتر است یا تسالونیکی,0
+fa-gr-procedure,fa,GR,procedure,مراحل خرید ملک در یونان برای ایرانیان از خارج کشور,0
+ar-tr-buy,ar,TR,buy,أبحث عن شقة جديدة بالتقسيط مباشرة من المطور في إسطنبول,0
+ar-tr-price,ar,TR,price,كم أسعار الشقق الجديدة في أنطاليا وألانيا والدفعة الأولى,0
+ar-tr-objection,ar,TR,objection,مشاكل الأجانب عند شراء شقة جديدة في تركيا,0
+ar-tr-comparison,ar,TR,comparison,شراء شقة جاهزة أم على المخطط في إسطنبول,0
+ar-tr-procedure,ar,TR,procedure,شراء عقار في تركيا للإقامة أو الجنسية ما الشروط,0
+ar-nc-buy,ar,NC,buy,أبحث عن شقة بالتقسيط في إسكيليه لونغ بيتش قبرص الشمالية,0
+ar-nc-price,ar,NC,price,أسعار الشقق الجديدة في كيرينيا وشروط الدفع,0
+ar-nc-objection,ar,NC,objection,مشاكل سند الملكية وعقد شراء العقار في شمال قبرص,0
+ar-nc-comparison,ar,NC,comparison,أيهما أفضل للاستثمار العقاري إسكيليه أم كيرينيا,0
+ar-nc-procedure,ar,NC,procedure,تكاليف المعيشة في شمال قبرص بعد شراء شقة,0
+ar-ae-buy,ar,AE,buy,أبحث عن شقة على المخطط في دبي مباشرة من المطور,0
+ar-ae-price,ar,AE,price,أسعار الشقق الجديدة في دبي والدفعة الأولى وخطة السداد,0
+ar-ae-objection,ar,AE,objection,تأخر تسليم المشاريع العقارية ورسوم الخدمات في دبي,0
+ar-ae-comparison,ar,AE,comparison,أيهما أفضل للاستثمار العقاري دبي أم إسطنبول,0
+ar-ae-procedure,ar,AE,procedure,شروط الإقامة في الإمارات عن طريق شراء عقار في دبي,0
+ar-gr-buy,ar,GR,buy,أبحث عن عقار مؤهل للإقامة الذهبية في اليونان,0
+ar-gr-price,ar,GR,price,أسعار الشقق المؤهلة للفيزا الذهبية في أثينا,0
+ar-gr-objection,ar,GR,objection,مشاكل شراء العقار للإقامة الذهبية في اليونان,0
+ar-gr-comparison,ar,GR,comparison,أثينا أم سالونيك للاستثمار في العقارات السكنية,0
+ar-gr-procedure,ar,GR,procedure,كيف يشتري الأجانب عقارا جديدا في اليونان عن بعد,0
+en-tr-buy,en,TR,buy,Looking for a new build apartment in Istanbul direct from developer with instalments,0
+en-tr-price,en,TR,price,Alanya new build apartment prices and deposit payment plans,0
+en-tr-objection,en,TR,objection,Problems foreigners face buying new build property in Turkey,0
+en-tr-comparison,en,TR,comparison,Ready to move or off plan apartments in Antalya for buyers,0
+en-tr-procedure,en,TR,procedure,Buying property in Turkey for residence permit or citizenship,0
+en-nc-buy,en,NC,buy,Looking for a new build apartment in Iskele Long Beach with instalments,0
+en-nc-price,en,NC,price,Kyrenia new development apartment prices and deposit,0
+en-nc-objection,en,NC,objection,North Cyprus property title deed and purchase contract concerns,0
+en-nc-comparison,en,NC,comparison,Iskele versus Kyrenia for buying an investment apartment,0
+en-nc-procedure,en,NC,procedure,Cost of living in North Cyprus after buying a home,0
+en-ae-buy,en,AE,buy,Looking to buy off plan property in Dubai direct from developer,0
+en-ae-price,en,AE,price,Dubai new build apartment prices and down payment plans,0
+en-ae-objection,en,AE,objection,Dubai off plan delivery delays and service charge concerns,0
+en-ae-comparison,en,AE,comparison,Dubai versus Istanbul for buying a rental investment apartment,0
+en-ae-procedure,en,AE,procedure,Buying property in Dubai to qualify for UAE residency,0
+en-gr-buy,en,GR,buy,Looking for a new build property eligible for Greece Golden Visa,0
+en-gr-price,en,GR,price,Athens Golden Visa property prices and payment options,0
+en-gr-objection,en,GR,objection,Greek Golden Visa property conversion and contract concerns,0
+en-gr-comparison,en,GR,comparison,Athens versus Thessaloniki for investment property buyers,0
+en-gr-procedure,en,GR,procedure,How can a foreign buyer purchase a new build in Greece remotely,0
+uk-tr-buy,uk,TR,buy,Шукаю квартиру в новобудові Стамбула від забудовника з розтермінуванням,0
+uk-tr-price,uk,TR,price,Ціни на новобудови в Аланії та розмір першого внеску,0
+uk-tr-objection,uk,TR,objection,Проблеми іноземців під час купівлі житла в Туреччині,0
+uk-tr-comparison,uk,TR,comparison,Готова квартира чи новобудова на етапі будівництва в Анталії,0
+uk-tr-procedure,uk,TR,procedure,Купівля житла в Туреччині для посвідки на проживання або громадянства,0
+uk-nc-buy,uk,NC,buy,Шукаю нову квартиру в Іскеле Лонг Біч з розтермінуванням,0
+uk-nc-price,uk,NC,price,Ціни на новобудови в Кіренії та умови оплати,0
+uk-nc-objection,uk,NC,objection,Проблеми з правом власності та договором купівлі житла на Північному Кіпрі,0
+uk-nc-comparison,uk,NC,comparison,Іскеле чи Кіренія де краще купити квартиру для інвестицій,0
+uk-nc-procedure,uk,NC,procedure,Вартість життя на Північному Кіпрі після купівлі житла,0
+uk-ae-buy,uk,AE,buy,Шукаю квартиру в Дубаї від забудовника на етапі будівництва,0
+uk-ae-price,uk,AE,price,Ціни на новобудови в Дубаї та перший внесок,0
+uk-ae-objection,uk,AE,objection,Затримки здачі новобудов і плата за обслуговування в Дубаї,0
+uk-ae-comparison,uk,AE,comparison,Дубай чи Туреччина для інвестицій у житлову нерухомість,0
+uk-ae-procedure,uk,AE,procedure,Купівля квартири в Дубаї для отримання резидентства ОАЕ,0
+uk-gr-buy,uk,GR,buy,Шукаю нерухомість у Греції для золотої візи,0
+uk-gr-price,uk,GR,price,Ціни на квартири в Афінах для програми Golden Visa,0
+uk-gr-objection,uk,GR,objection,Ризики купівлі нерухомості для золотої візи в Греції,0
+uk-gr-comparison,uk,GR,comparison,Афіни чи Салоніки для інвестицій у квартиру,0
+uk-gr-procedure,uk,GR,procedure,Як українцю дистанційно купити новобудову в Греції,0
+de-tr-buy,de,TR,buy,Suche Neubauwohnung in Istanbul direkt vom Bauträger mit Ratenzahlung,0
+de-tr-price,de,TR,price,Preise und Anzahlung für Neubauwohnungen in Alanya,0
+de-tr-objection,de,TR,objection,Probleme ausländischer Käufer beim Neubau Immobilienkauf in der Türkei,0
+de-tr-comparison,de,TR,comparison,Bezugsfertige Wohnung oder Kauf vom Plan in Antalya,0
+de-tr-procedure,de,TR,procedure,Immobilienkauf in der Türkei für Aufenthaltstitel oder Staatsbürgerschaft,0
+de-nc-buy,de,NC,buy,Suche Neubauwohnung in Iskele Long Beach Nordzypern mit Ratenzahlung,0
+de-nc-price,de,NC,price,Preise und Zahlungspläne für Neubauwohnungen in Kyrenia,0
+de-nc-objection,de,NC,objection,Probleme mit Eigentumstitel und Kaufvertrag in Nordzypern,0
+de-nc-comparison,de,NC,comparison,Iskele oder Kyrenia wo lohnt sich der Wohnungskauf,0
+de-nc-procedure,de,NC,procedure,Lebenshaltungskosten in Nordzypern nach dem Immobilienkauf,0
+de-ae-buy,de,AE,buy,Suche Off Plan Wohnung in Dubai direkt vom Bauträger,0
+de-ae-price,de,AE,price,Neubauwohnung Dubai Preise Anzahlung und Zahlungsplan,0
+de-ae-objection,de,AE,objection,Bauverzögerungen und Servicegebühren beim Wohnungskauf in Dubai,0
+de-ae-comparison,de,AE,comparison,Dubai oder Istanbul als Immobilieninvestment,0
+de-ae-procedure,de,AE,procedure,Aufenthaltserlaubnis in den VAE durch Wohnungskauf in Dubai,0
+de-gr-buy,de,GR,buy,Suche Immobilie in Griechenland für Golden Visa,0
+de-gr-price,de,GR,price,Preise für Golden Visa geeignete Wohnungen in Athen,0
+de-gr-objection,de,GR,objection,Risiken beim Immobilienkauf für das Golden Visa in Griechenland,0
+de-gr-comparison,de,GR,comparison,Athen oder Thessaloniki für Immobilieninvestitionen,0
+de-gr-procedure,de,GR,procedure,Wie kauft man als Ausländer eine Neubauwohnung in Griechenland aus der Ferne,0

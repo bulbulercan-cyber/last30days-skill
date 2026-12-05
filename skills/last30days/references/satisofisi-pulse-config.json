@@ -1,0 +1,1166 @@
+{
+  "schema_version": "1.0",
+  "seed_status": "editorial hypotheses; not measured search volumes or real user quotes",
+  "language_weights_per_20": {
+    "ru": 6,
+    "fa": 5,
+    "ar": 5,
+    "tr": 1,
+    "uk": 1,
+    "en": 1,
+    "de": 1
+  },
+  "markets": [
+    "TR",
+    "NC",
+    "AE",
+    "GR"
+  ],
+  "queries": [
+    {
+      "id": "tr-tr-buy",
+      "language": "tr",
+      "market": "TR",
+      "intent": "buy",
+      "query": "İstanbul müteahhitten taksitli sıfır daire arıyorum",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-tr-price",
+      "language": "tr",
+      "market": "TR",
+      "intent": "price",
+      "query": "Türkiye'de yeni konut fiyatı ve ödeme planı nasıl öğrenilir",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-tr-objection",
+      "language": "tr",
+      "market": "TR",
+      "intent": "objection",
+      "query": "Antalya Alanya yeni konut almak isteyen yabancıların sorunları",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-tr-comparison",
+      "language": "tr",
+      "market": "TR",
+      "intent": "comparison",
+      "query": "İstanbul'da teslim edilmiş yeni konut mu inşaattan daire mi",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-tr-procedure",
+      "language": "tr",
+      "market": "TR",
+      "intent": "procedure",
+      "query": "Türkiye'de ev almak için vatandaşlık ve ikamet seçenekleri",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-nc-buy",
+      "language": "tr",
+      "market": "NC",
+      "intent": "buy",
+      "query": "İskele Long Beach satılık yeni daire fiyat ve taksit",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-nc-price",
+      "language": "tr",
+      "market": "NC",
+      "intent": "price",
+      "query": "Girne müteahhitten deniz manzaralı yeni daire arıyorum",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-nc-objection",
+      "language": "tr",
+      "market": "NC",
+      "intent": "objection",
+      "query": "Kuzey Kıbrıs'ta ev alırken koçan ve sözleşme sorunları",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-nc-comparison",
+      "language": "tr",
+      "market": "NC",
+      "intent": "comparison",
+      "query": "KKTC İskele mi Girne mi yatırım için",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-nc-procedure",
+      "language": "tr",
+      "market": "NC",
+      "intent": "procedure",
+      "query": "Kuzey Kıbrıs'ta ev alıp yaşamak aylık giderler",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-ae-buy",
+      "language": "tr",
+      "market": "AE",
+      "intent": "buy",
+      "query": "Dubai müteahhitten off plan daire ödeme planı arıyorum",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-ae-price",
+      "language": "tr",
+      "market": "AE",
+      "intent": "price",
+      "query": "Dubai'de yeni daire fiyatları peşinat ne kadar",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-ae-objection",
+      "language": "tr",
+      "market": "AE",
+      "intent": "objection",
+      "query": "Dubai'de inşaattan ev alırken teslimat ve aidat sorunları",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-ae-comparison",
+      "language": "tr",
+      "market": "AE",
+      "intent": "comparison",
+      "query": "Dubai mi İstanbul mu konut yatırımı için",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-ae-procedure",
+      "language": "tr",
+      "market": "AE",
+      "intent": "procedure",
+      "query": "Dubai'de ev almak oturum izni için uygun mu",
+      "priority_override": 0
+    },
+    {
+      "id": "tr-gr-buy",
+      "language": "tr",
+      "market": "GR",
+      "intent": "buy",
+      "query": "Yunanistan Golden Visa için ev arıyorum Türkiye'den",
+      "priority_override": 10
+    },
+    {
+      "id": "tr-gr-price",
+      "language": "tr",
+      "market": "GR",
+      "intent": "price",
+      "query": "Atina Golden Visa uygun konut fiyatı ve ödeme planı",
+      "priority_override": 10
+    },
+    {
+      "id": "tr-gr-objection",
+      "language": "tr",
+      "market": "GR",
+      "intent": "objection",
+      "query": "Yunanistan Golden Visa ev alırken tapu ve dönüşüm sorunları",
+      "priority_override": 10
+    },
+    {
+      "id": "tr-gr-comparison",
+      "language": "tr",
+      "market": "GR",
+      "intent": "comparison",
+      "query": "Atina mı Selanik mi Golden Visa yatırımı",
+      "priority_override": 10
+    },
+    {
+      "id": "tr-gr-procedure",
+      "language": "tr",
+      "market": "GR",
+      "intent": "procedure",
+      "query": "Türkler Yunanistan Golden Visa başvurusu ev alma süreci",
+      "priority_override": 10
+    },
+    {
+      "id": "ru-tr-buy",
+      "language": "ru",
+      "market": "TR",
+      "intent": "buy",
+      "query": "Ищу квартиру в новостройке Стамбула от застройщика в рассрочку",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-tr-price",
+      "language": "ru",
+      "market": "TR",
+      "intent": "price",
+      "query": "Сколько стоит новая квартира в Аланье и какой первый взнос",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-tr-objection",
+      "language": "ru",
+      "market": "TR",
+      "intent": "objection",
+      "query": "Какие проблемы у иностранцев при покупке новостройки в Турции",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-tr-comparison",
+      "language": "ru",
+      "market": "TR",
+      "intent": "comparison",
+      "query": "Готовая квартира или на этапе строительства в Анталье",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-tr-procedure",
+      "language": "ru",
+      "market": "TR",
+      "intent": "procedure",
+      "query": "Покупка недвижимости в Турции для ВНЖ и гражданства",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-nc-buy",
+      "language": "ru",
+      "market": "NC",
+      "intent": "buy",
+      "query": "Ищу квартиру от застройщика в Искеле Лонг Бич в рассрочку",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-nc-price",
+      "language": "ru",
+      "market": "NC",
+      "intent": "price",
+      "query": "Цены на новостройки в Кирении Северный Кипр",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-nc-objection",
+      "language": "ru",
+      "market": "NC",
+      "intent": "objection",
+      "query": "Проблемы с титулом и договором при покупке жилья на Северном Кипре",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-nc-comparison",
+      "language": "ru",
+      "market": "NC",
+      "intent": "comparison",
+      "query": "Искеле или Кирения где лучше купить квартиру",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-nc-procedure",
+      "language": "ru",
+      "market": "NC",
+      "intent": "procedure",
+      "query": "Сколько стоит жить на Северном Кипре после покупки жилья",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-ae-buy",
+      "language": "ru",
+      "market": "AE",
+      "intent": "buy",
+      "query": "Ищу квартиру в Дубае от застройщика с рассрочкой",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-ae-price",
+      "language": "ru",
+      "market": "AE",
+      "intent": "price",
+      "query": "Первоначальный взнос и цены на off plan в Дубае",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-ae-objection",
+      "language": "ru",
+      "market": "AE",
+      "intent": "objection",
+      "query": "Задержка сдачи новостроек и сервисные сборы в Дубае",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-ae-comparison",
+      "language": "ru",
+      "market": "AE",
+      "intent": "comparison",
+      "query": "Дубай или Турция для покупки инвестиционной квартиры",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-ae-procedure",
+      "language": "ru",
+      "market": "AE",
+      "intent": "procedure",
+      "query": "Можно ли получить резидентство ОАЭ при покупке квартиры",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-gr-buy",
+      "language": "ru",
+      "market": "GR",
+      "intent": "buy",
+      "query": "Ищу квартиру в Греции под золотую визу",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-gr-price",
+      "language": "ru",
+      "market": "GR",
+      "intent": "price",
+      "query": "Цены на квартиры для Golden Visa в Афинах",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-gr-objection",
+      "language": "ru",
+      "market": "GR",
+      "intent": "objection",
+      "query": "Риски покупки недвижимости под золотую визу в Греции",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-gr-comparison",
+      "language": "ru",
+      "market": "GR",
+      "intent": "comparison",
+      "query": "Афины или Салоники где купить инвестиционную квартиру",
+      "priority_override": 0
+    },
+    {
+      "id": "ru-gr-procedure",
+      "language": "ru",
+      "market": "GR",
+      "intent": "procedure",
+      "query": "Как иностранцу купить новостройку в Греции дистанционно",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-tr-buy",
+      "language": "fa",
+      "market": "TR",
+      "intent": "buy",
+      "query": "دنبال آپارتمان نوساز اقساطی مستقیم از سازنده در استانبول هستم",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-tr-price",
+      "language": "fa",
+      "market": "TR",
+      "intent": "price",
+      "query": "قیمت آپارتمان نوساز آلانیا و مبلغ پیش پرداخت چقدر است",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-tr-objection",
+      "language": "fa",
+      "market": "TR",
+      "intent": "objection",
+      "query": "مشکلات ایرانیان هنگام خرید خانه نوساز در ترکیه",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-tr-comparison",
+      "language": "fa",
+      "market": "TR",
+      "intent": "comparison",
+      "query": "خرید آپارتمان آماده تحویل یا پیش خرید در آنتالیا",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-tr-procedure",
+      "language": "fa",
+      "market": "TR",
+      "intent": "procedure",
+      "query": "خرید ملک در ترکیه برای اقامت و شهروندی چه شرایطی دارد",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-nc-buy",
+      "language": "fa",
+      "market": "NC",
+      "intent": "buy",
+      "query": "دنبال آپارتمان اقساطی در اسکله لانگ بیچ قبرس شمالی هستم",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-nc-price",
+      "language": "fa",
+      "market": "NC",
+      "intent": "price",
+      "query": "قیمت خانه نوساز در گیرنه قبرس شمالی و شرایط پرداخت",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-nc-objection",
+      "language": "fa",
+      "market": "NC",
+      "intent": "objection",
+      "query": "مشکلات سند و قرارداد خرید ملک در قبرس شمالی",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-nc-comparison",
+      "language": "fa",
+      "market": "NC",
+      "intent": "comparison",
+      "query": "برای خرید ملک در قبرس شمالی اسکله بهتر است یا گیرنه",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-nc-procedure",
+      "language": "fa",
+      "market": "NC",
+      "intent": "procedure",
+      "query": "هزینه زندگی در قبرس شمالی بعد از خرید خانه",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-ae-buy",
+      "language": "fa",
+      "market": "AE",
+      "intent": "buy",
+      "query": "دنبال پیش خرید آپارتمان در دبی مستقیم از سازنده هستم",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-ae-price",
+      "language": "fa",
+      "market": "AE",
+      "intent": "price",
+      "query": "قیمت آپارتمان نوساز دبی و میزان پیش پرداخت",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-ae-objection",
+      "language": "fa",
+      "market": "AE",
+      "intent": "objection",
+      "query": "مشکلات تأخیر تحویل و شارژ ساختمان در دبی",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-ae-comparison",
+      "language": "fa",
+      "market": "AE",
+      "intent": "comparison",
+      "query": "برای سرمایه گذاری ملکی دبی بهتر است یا ترکیه",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-ae-procedure",
+      "language": "fa",
+      "market": "AE",
+      "intent": "procedure",
+      "query": "شرایط اقامت امارات با خرید ملک در دبی",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-gr-buy",
+      "language": "fa",
+      "market": "GR",
+      "intent": "buy",
+      "query": "دنبال ملک مناسب گلدن ویزای یونان هستم",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-gr-price",
+      "language": "fa",
+      "market": "GR",
+      "intent": "price",
+      "query": "قیمت آپارتمان مناسب ویزای طلایی در آتن",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-gr-objection",
+      "language": "fa",
+      "market": "GR",
+      "intent": "objection",
+      "query": "مشکلات حقوقی خرید ملک برای گلدن ویزای یونان",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-gr-comparison",
+      "language": "fa",
+      "market": "GR",
+      "intent": "comparison",
+      "query": "برای سرمایه گذاری ملکی آتن بهتر است یا تسالونیکی",
+      "priority_override": 0
+    },
+    {
+      "id": "fa-gr-procedure",
+      "language": "fa",
+      "market": "GR",
+      "intent": "procedure",
+      "query": "مراحل خرید ملک در یونان برای ایرانیان از خارج کشور",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-tr-buy",
+      "language": "ar",
+      "market": "TR",
+      "intent": "buy",
+      "query": "أبحث عن شقة جديدة بالتقسيط مباشرة من المطور في إسطنبول",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-tr-price",
+      "language": "ar",
+      "market": "TR",
+      "intent": "price",
+      "query": "كم أسعار الشقق الجديدة في أنطاليا وألانيا والدفعة الأولى",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-tr-objection",
+      "language": "ar",
+      "market": "TR",
+      "intent": "objection",
+      "query": "مشاكل الأجانب عند شراء شقة جديدة في تركيا",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-tr-comparison",
+      "language": "ar",
+      "market": "TR",
+      "intent": "comparison",
+      "query": "شراء شقة جاهزة أم على المخطط في إسطنبول",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-tr-procedure",
+      "language": "ar",
+      "market": "TR",
+      "intent": "procedure",
+      "query": "شراء عقار في تركيا للإقامة أو الجنسية ما الشروط",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-nc-buy",
+      "language": "ar",
+      "market": "NC",
+      "intent": "buy",
+      "query": "أبحث عن شقة بالتقسيط في إسكيليه لونغ بيتش قبرص الشمالية",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-nc-price",
+      "language": "ar",
+      "market": "NC",
+      "intent": "price",
+      "query": "أسعار الشقق الجديدة في كيرينيا وشروط الدفع",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-nc-objection",
+      "language": "ar",
+      "market": "NC",
+      "intent": "objection",
+      "query": "مشاكل سند الملكية وعقد شراء العقار في شمال قبرص",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-nc-comparison",
+      "language": "ar",
+      "market": "NC",
+      "intent": "comparison",
+      "query": "أيهما أفضل للاستثمار العقاري إسكيليه أم كيرينيا",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-nc-procedure",
+      "language": "ar",
+      "market": "NC",
+      "intent": "procedure",
+      "query": "تكاليف المعيشة في شمال قبرص بعد شراء شقة",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-ae-buy",
+      "language": "ar",
+      "market": "AE",
+      "intent": "buy",
+      "query": "أبحث عن شقة على المخطط في دبي مباشرة من المطور",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-ae-price",
+      "language": "ar",
+      "market": "AE",
+      "intent": "price",
+      "query": "أسعار الشقق الجديدة في دبي والدفعة الأولى وخطة السداد",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-ae-objection",
+      "language": "ar",
+      "market": "AE",
+      "intent": "objection",
+      "query": "تأخر تسليم المشاريع العقارية ورسوم الخدمات في دبي",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-ae-comparison",
+      "language": "ar",
+      "market": "AE",
+      "intent": "comparison",
+      "query": "أيهما أفضل للاستثمار العقاري دبي أم إسطنبول",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-ae-procedure",
+      "language": "ar",
+      "market": "AE",
+      "intent": "procedure",
+      "query": "شروط الإقامة في الإمارات عن طريق شراء عقار في دبي",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-gr-buy",
+      "language": "ar",
+      "market": "GR",
+      "intent": "buy",
+      "query": "أبحث عن عقار مؤهل للإقامة الذهبية في اليونان",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-gr-price",
+      "language": "ar",
+      "market": "GR",
+      "intent": "price",
+      "query": "أسعار الشقق المؤهلة للفيزا الذهبية في أثينا",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-gr-objection",
+      "language": "ar",
+      "market": "GR",
+      "intent": "objection",
+      "query": "مشاكل شراء العقار للإقامة الذهبية في اليونان",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-gr-comparison",
+      "language": "ar",
+      "market": "GR",
+      "intent": "comparison",
+      "query": "أثينا أم سالونيك للاستثمار في العقارات السكنية",
+      "priority_override": 0
+    },
+    {
+      "id": "ar-gr-procedure",
+      "language": "ar",
+      "market": "GR",
+      "intent": "procedure",
+      "query": "كيف يشتري الأجانب عقارا جديدا في اليونان عن بعد",
+      "priority_override": 0
+    },
+    {
+      "id": "en-tr-buy",
+      "language": "en",
+      "market": "TR",
+      "intent": "buy",
+      "query": "Looking for a new build apartment in Istanbul direct from developer with instalments",
+      "priority_override": 0
+    },
+    {
+      "id": "en-tr-price",
+      "language": "en",
+      "market": "TR",
+      "intent": "price",
+      "query": "Alanya new build apartment prices and deposit payment plans",
+      "priority_override": 0
+    },
+    {
+      "id": "en-tr-objection",
+      "language": "en",
+      "market": "TR",
+      "intent": "objection",
+      "query": "Problems foreigners face buying new build property in Turkey",
+      "priority_override": 0
+    },
+    {
+      "id": "en-tr-comparison",
+      "language": "en",
+      "market": "TR",
+      "intent": "comparison",
+      "query": "Ready to move or off plan apartments in Antalya for buyers",
+      "priority_override": 0
+    },
+    {
+      "id": "en-tr-procedure",
+      "language": "en",
+      "market": "TR",
+      "intent": "procedure",
+      "query": "Buying property in Turkey for residence permit or citizenship",
+      "priority_override": 0
+    },
+    {
+      "id": "en-nc-buy",
+      "language": "en",
+      "market": "NC",
+      "intent": "buy",
+      "query": "Looking for a new build apartment in Iskele Long Beach with instalments",
+      "priority_override": 0
+    },
+    {
+      "id": "en-nc-price",
+      "language": "en",
+      "market": "NC",
+      "intent": "price",
+      "query": "Kyrenia new development apartment prices and deposit",
+      "priority_override": 0
+    },
+    {
+      "id": "en-nc-objection",
+      "language": "en",
+      "market": "NC",
+      "intent": "objection",
+      "query": "North Cyprus property title deed and purchase contract concerns",
+      "priority_override": 0
+    },
+    {
+      "id": "en-nc-comparison",
+      "language": "en",
+      "market": "NC",
+      "intent": "comparison",
+      "query": "Iskele versus Kyrenia for buying an investment apartment",
+      "priority_override": 0
+    },
+    {
+      "id": "en-nc-procedure",
+      "language": "en",
+      "market": "NC",
+      "intent": "procedure",
+      "query": "Cost of living in North Cyprus after buying a home",
+      "priority_override": 0
+    },
+    {
+      "id": "en-ae-buy",
+      "language": "en",
+      "market": "AE",
+      "intent": "buy",
+      "query": "Looking to buy off plan property in Dubai direct from developer",
+      "priority_override": 0
+    },
+    {
+      "id": "en-ae-price",
+      "language": "en",
+      "market": "AE",
+      "intent": "price",
+      "query": "Dubai new build apartment prices and down payment plans",
+      "priority_override": 0
+    },
+    {
+      "id": "en-ae-objection",
+      "language": "en",
+      "market": "AE",
+      "intent": "objection",
+      "query": "Dubai off plan delivery delays and service charge concerns",
+      "priority_override": 0
+    },
+    {
+      "id": "en-ae-comparison",
+      "language": "en",
+      "market": "AE",
+      "intent": "comparison",
+      "query": "Dubai versus Istanbul for buying a rental investment apartment",
+      "priority_override": 0
+    },
+    {
+      "id": "en-ae-procedure",
+      "language": "en",
+      "market": "AE",
+      "intent": "procedure",
+      "query": "Buying property in Dubai to qualify for UAE residency",
+      "priority_override": 0
+    },
+    {
+      "id": "en-gr-buy",
+      "language": "en",
+      "market": "GR",
+      "intent": "buy",
+      "query": "Looking for a new build property eligible for Greece Golden Visa",
+      "priority_override": 0
+    },
+    {
+      "id": "en-gr-price",
+      "language": "en",
+      "market": "GR",
+      "intent": "price",
+      "query": "Athens Golden Visa property prices and payment options",
+      "priority_override": 0
+    },
+    {
+      "id": "en-gr-objection",
+      "language": "en",
+      "market": "GR",
+      "intent": "objection",
+      "query": "Greek Golden Visa property conversion and contract concerns",
+      "priority_override": 0
+    },
+    {
+      "id": "en-gr-comparison",
+      "language": "en",
+      "market": "GR",
+      "intent": "comparison",
+      "query": "Athens versus Thessaloniki for investment property buyers",
+      "priority_override": 0
+    },
+    {
+      "id": "en-gr-procedure",
+      "language": "en",
+      "market": "GR",
+      "intent": "procedure",
+      "query": "How can a foreign buyer purchase a new build in Greece remotely",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-tr-buy",
+      "language": "uk",
+      "market": "TR",
+      "intent": "buy",
+      "query": "Шукаю квартиру в новобудові Стамбула від забудовника з розтермінуванням",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-tr-price",
+      "language": "uk",
+      "market": "TR",
+      "intent": "price",
+      "query": "Ціни на новобудови в Аланії та розмір першого внеску",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-tr-objection",
+      "language": "uk",
+      "market": "TR",
+      "intent": "objection",
+      "query": "Проблеми іноземців під час купівлі житла в Туреччині",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-tr-comparison",
+      "language": "uk",
+      "market": "TR",
+      "intent": "comparison",
+      "query": "Готова квартира чи новобудова на етапі будівництва в Анталії",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-tr-procedure",
+      "language": "uk",
+      "market": "TR",
+      "intent": "procedure",
+      "query": "Купівля житла в Туреччині для посвідки на проживання або громадянства",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-nc-buy",
+      "language": "uk",
+      "market": "NC",
+      "intent": "buy",
+      "query": "Шукаю нову квартиру в Іскеле Лонг Біч з розтермінуванням",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-nc-price",
+      "language": "uk",
+      "market": "NC",
+      "intent": "price",
+      "query": "Ціни на новобудови в Кіренії та умови оплати",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-nc-objection",
+      "language": "uk",
+      "market": "NC",
+      "intent": "objection",
+      "query": "Проблеми з правом власності та договором купівлі житла на Північному Кіпрі",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-nc-comparison",
+      "language": "uk",
+      "market": "NC",
+      "intent": "comparison",
+      "query": "Іскеле чи Кіренія де краще купити квартиру для інвестицій",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-nc-procedure",
+      "language": "uk",
+      "market": "NC",
+      "intent": "procedure",
+      "query": "Вартість життя на Північному Кіпрі після купівлі житла",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-ae-buy",
+      "language": "uk",
+      "market": "AE",
+      "intent": "buy",
+      "query": "Шукаю квартиру в Дубаї від забудовника на етапі будівництва",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-ae-price",
+      "language": "uk",
+      "market": "AE",
+      "intent": "price",
+      "query": "Ціни на новобудови в Дубаї та перший внесок",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-ae-objection",
+      "language": "uk",
+      "market": "AE",
+      "intent": "objection",
+      "query": "Затримки здачі новобудов і плата за обслуговування в Дубаї",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-ae-comparison",
+      "language": "uk",
+      "market": "AE",
+      "intent": "comparison",
+      "query": "Дубай чи Туреччина для інвестицій у житлову нерухомість",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-ae-procedure",
+      "language": "uk",
+      "market": "AE",
+      "intent": "procedure",
+      "query": "Купівля квартири в Дубаї для отримання резидентства ОАЕ",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-gr-buy",
+      "language": "uk",
+      "market": "GR",
+      "intent": "buy",
+      "query": "Шукаю нерухомість у Греції для золотої візи",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-gr-price",
+      "language": "uk",
+      "market": "GR",
+      "intent": "price",
+      "query": "Ціни на квартири в Афінах для програми Golden Visa",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-gr-objection",
+      "language": "uk",
+      "market": "GR",
+      "intent": "objection",
+      "query": "Ризики купівлі нерухомості для золотої візи в Греції",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-gr-comparison",
+      "language": "uk",
+      "market": "GR",
+      "intent": "comparison",
+      "query": "Афіни чи Салоніки для інвестицій у квартиру",
+      "priority_override": 0
+    },
+    {
+      "id": "uk-gr-procedure",
+      "language": "uk",
+      "market": "GR",
+      "intent": "procedure",
+      "query": "Як українцю дистанційно купити новобудову в Греції",
+      "priority_override": 0
+    },
+    {
+      "id": "de-tr-buy",
+      "language": "de",
+      "market": "TR",
+      "intent": "buy",
+      "query": "Suche Neubauwohnung in Istanbul direkt vom Bauträger mit Ratenzahlung",
+      "priority_override": 0
+    },
+    {
+      "id": "de-tr-price",
+      "language": "de",
+      "market": "TR",
+      "intent": "price",
+      "query": "Preise und Anzahlung für Neubauwohnungen in Alanya",
+      "priority_override": 0
+    },
+    {
+      "id": "de-tr-objection",
+      "language": "de",
+      "market": "TR",
+      "intent": "objection",
+      "query": "Probleme ausländischer Käufer beim Neubau Immobilienkauf in der Türkei",
+      "priority_override": 0
+    },
+    {
+      "id": "de-tr-comparison",
+      "language": "de",
+      "market": "TR",
+      "intent": "comparison",
+      "query": "Bezugsfertige Wohnung oder Kauf vom Plan in Antalya",
+      "priority_override": 0
+    },
+    {
+      "id": "de-tr-procedure",
+      "language": "de",
+      "market": "TR",
+      "intent": "procedure",
+      "query": "Immobilienkauf in der Türkei für Aufenthaltstitel oder Staatsbürgerschaft",
+      "priority_override": 0
+    },
+    {
+      "id": "de-nc-buy",
+      "language": "de",
+      "market": "NC",
+      "intent": "buy",
+      "query": "Suche Neubauwohnung in Iskele Long Beach Nordzypern mit Ratenzahlung",
+      "priority_override": 0
+    },
+    {
+      "id": "de-nc-price",
+      "language": "de",
+      "market": "NC",
+      "intent": "price",
+      "query": "Preise und Zahlungspläne für Neubauwohnungen in Kyrenia",
+      "priority_override": 0
+    },
+    {
+      "id": "de-nc-objection",
+      "language": "de",
+      "market": "NC",
+      "intent": "objection",
+      "query": "Probleme mit Eigentumstitel und Kaufvertrag in Nordzypern",
+      "priority_override": 0
+    },
+    {
+      "id": "de-nc-comparison",
+      "language": "de",
+      "market": "NC",
+      "intent": "comparison",
+      "query": "Iskele oder Kyrenia wo lohnt sich der Wohnungskauf",
+      "priority_override": 0
+    },
+    {
+      "id": "de-nc-procedure",
+      "language": "de",
+      "market": "NC",
+      "intent": "procedure",
+      "query": "Lebenshaltungskosten in Nordzypern nach dem Immobilienkauf",
+      "priority_override": 0
+    },
+    {
+      "id": "de-ae-buy",
+      "language": "de",
+      "market": "AE",
+      "intent": "buy",
+      "query": "Suche Off Plan Wohnung in Dubai direkt vom Bauträger",
+      "priority_override": 0
+    },
+    {
+      "id": "de-ae-price",
+      "language": "de",
+      "market": "AE",
+      "intent": "price",
+      "query": "Neubauwohnung Dubai Preise Anzahlung und Zahlungsplan",
+      "priority_override": 0
+    },
+    {
+      "id": "de-ae-objection",
+      "language": "de",
+      "market": "AE",
+      "intent": "objection",
+      "query": "Bauverzögerungen und Servicegebühren beim Wohnungskauf in Dubai",
+      "priority_override": 0
+    },
+    {
+      "id": "de-ae-comparison",
+      "language": "de",
+      "market": "AE",
+      "intent": "comparison",
+      "query": "Dubai oder Istanbul als Immobilieninvestment",
+      "priority_override": 0
+    },
+    {
+      "id": "de-ae-procedure",
+      "language": "de",
+      "market": "AE",
+      "intent": "procedure",
+      "query": "Aufenthaltserlaubnis in den VAE durch Wohnungskauf in Dubai",
+      "priority_override": 0
+    },
+    {
+      "id": "de-gr-buy",
+      "language": "de",
+      "market": "GR",
+      "intent": "buy",
+      "query": "Suche Immobilie in Griechenland für Golden Visa",
+      "priority_override": 0
+    },
+    {
+      "id": "de-gr-price",
+      "language": "de",
+      "market": "GR",
+      "intent": "price",
+      "query": "Preise für Golden Visa geeignete Wohnungen in Athen",
+      "priority_override": 0
+    },
+    {
+      "id": "de-gr-objection",
+      "language": "de",
+      "market": "GR",
+      "intent": "objection",
+      "query": "Risiken beim Immobilienkauf für das Golden Visa in Griechenland",
+      "priority_override": 0
+    },
+    {
+      "id": "de-gr-comparison",
+      "language": "de",
+      "market": "GR",
+      "intent": "comparison",
+      "query": "Athen oder Thessaloniki für Immobilieninvestitionen",
+      "priority_override": 0
+    },
+    {
+      "id": "de-gr-procedure",
+      "language": "de",
+      "market": "GR",
+      "intent": "procedure",
+      "query": "Wie kauft man als Ausländer eine Neubauwohnung in Griechenland aus der Ferne",
+      "priority_override": 0
+    }
+  ],
+  "policy": {
+    "acquisition_only": true,
+    "first_hand_only": true,
+    "no_named_project_or_developer_social_promotion": true,
+    "tr_public_prices": false,
+    "outside_tr_prices": "dated verified starting price if available",
+    "require_content_inventory_before_new_page": true,
+    "do_not_auto_publish": true,
+    "sample_only": true
+  },
+  "sources_suggested": [
+    "reddit",
+    "x",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "grounding"
+  ],
+  "score_weights": {
+    "discussion": 35,
+    "momentum": 20,
+    "buying_intent": 25,
+    "market_fit": 10,
+    "content_gap": 10
+  }
+}

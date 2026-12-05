@@ -1,0 +1,1 @@
+Add an opt-in conversation-pulse research route with equal-window sample comparison, native engagement rankings, evidence-linked opportunity tasks and a packaged seven-language Satisofisi acquisition profile.
